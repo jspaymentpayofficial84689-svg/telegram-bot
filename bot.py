@@ -5,7 +5,7 @@ from aiogram.enums import ParseMode
 import aiosqlite
 
 BOT_TOKEN = "8738941494:AAHj4sTrw-OH6yjNlZIfjwfpNoJTdZ8kzIU"
-bot = Bot(token=BOT_TOKEN, parse_mode=ParseMode.HTML)
+bot = Bot(token=8738941494:AAHj4sTrw-OH6yjNlZIfjwfpNoJTdZ8kzIU, parse_mode=ParseMode.HTML)
 dp = Dispatcher()
 
 # ---------- DATABASE ----------
